@@ -1,0 +1,19 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.apk
+*.aab
+*.jks
+*.keystore
+*.hprof
+*.log
+.env
+.env.*
+captures/
+externalNativeBuild/
+.cxx/
+# Machine-specific legacy setup script.
+build_and_install.ps1
